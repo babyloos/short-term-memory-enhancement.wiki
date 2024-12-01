@@ -7,13 +7,18 @@ ReactNativeを使ったアプリケーション開発を行う上でのビルド
 npx expo start
 ```
 
-### ビルド
+### 開発用ビルド
 nativeライブラリの変更などを行った際には開発用ビルドを行い動作確認をする必要がある
 ```
 eas build --profile development --platform ios
 ```
 上記コマンド実行後に動作確認用コマンドを実行することでnativeライブラリの変更の動作確認ができる
 ※開発用、本番用ビルドに関わらず30回/月を超えるビルドには１ビルドにつき2ドルかかるので注意
+
+### 本番用ビルド
+```
+eas build --profile production --platform ios
+```
 
 ### リリース
 easを使ったリリースを行う
