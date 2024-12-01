@@ -10,20 +10,20 @@ npx expo start
 ### 開発用ビルド
 nativeライブラリの変更などを行った際には開発用ビルドを行い動作確認をする必要がある
 ```
-eas build --profile development --platform ios
+eas build --profile development
 ```
 上記コマンド実行後に動作確認用コマンドを実行することでnativeライブラリの変更の動作確認ができる
 ※開発用、本番用ビルドに関わらず30回/月を超えるビルドには１ビルドにつき2ドルかかるので注意
 
 ### 本番用ビルド
 ```
-eas build --profile production --platform ios
+eas build --profile production
 ```
 
 ### リリース
 easを使ったリリースを行う
 ```
-eas submit --platform ios --latest
+eas submit --platform [ios or android] --latest
 ```
 ※初回リリースやnativeライブラリの変更などを行った場合以外は後述のeas updateによって変更をリリースできる
 
